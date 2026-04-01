@@ -9,12 +9,11 @@ Certified Penetration Tester | Red Teaming | Bug Bounty
 [200] I am continuously learning and adapting to stay ahead in the evolving cybersecurity landscape.
 
 [✗] My goal is simple: Break systems to make them weaker
-[✓] My goal is simple: Break systems ethically to make them stronger.
+[✓] My goal is simple: Break systems ethically to make them stronger
 
 `,
 
 skills: `
-
 CATEGORY                     | PT (Penetration Tester)         | RT (Red Teamer)                 | BBH (Bug Bounty Hunter)
 ----------------------------------------------------------------------------------------------------------------------------------
 Recon / Enumeration          | Network enum, OSINT             | OSINT, target profiling         | Asset discovery, OSINT
@@ -159,15 +158,21 @@ projects: `
 `,
 
 certifications: `
-[✓] eJPT v2 (INE Security)
-[✓] PT1 (TryHackMe)
-[✓] CAPT (Hackviser)
-[✗] CWSE (Hackviser (70% Completed))
-[✓] OSCP (Offsec)
-[✓] OSCP+ (OffSec)
-[✗] CPTS (Hack The Box (In Progress))
-[✗] BSCP (Planning to take after CPTS)
+Completed:
+[✔] eJPT v2  :: Web attacks, networking, basic exploitation
+[✔] PT1      :: Practical labs, enumeration, beginner pentesting
+[✔] CAPT     :: Real-world attack simulations, reporting skills
+[✔] OSCP     :: Advanced exploitation, AD attacks, privilege escalation
+[✔] OSCP+    :: Updated techniques, modern infrastructure attacks
 
+Progress:
+[~] CWSE     :: Web security deep dive (70%)
+[~] CPTS     :: Advanced pentesting path, real-world scenarios 
+
+Futured:
+[ ] BSCP     :: Web exploitation specialization (planned)
+
+--------------------"Exploit. Learn. Repeat."--------------------
 `,
 
 blog: `
@@ -180,7 +185,6 @@ blog: `
 `,
 
 contact: `
-
 [200] [OK] Email      : varun.kendole@gmail.com
 [200] [OK] GitHub     : https://github.com/V4runKum4rK
 [200] [OK] Instagram  : https://www.instagram.com/chittu_varun/
