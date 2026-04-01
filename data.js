@@ -3,9 +3,13 @@ export const data = {
 whoami: `
 Certified Penetration Tester | Red Teaming | Bug Bounty
 
-[200] I specialize in identifying and exploiting real-world security weaknessesacross web applications, networks, and Active Directory environments.
-[200] My approach is driven by an attacker’s mindset—focused on deep enumeration, precise exploitation, and validating real-world impact.
-[200] I prioritize vulnerabilities that matter—delivering findings with clear methodology, technical depth, and measurable security risk.
+[200] I am a passionate Penetration Tester focused on identifying and exploiting real-world vulnerabilities across web applications and systems. 
+[200] I approach security with an attacker’s mindset, going beyond automated tools to uncover critical flaws and misconfigurations.
+[200] With hands-on experience in vulnerability assessment and ethical hacking, I deliver clear, actionable insights that help strengthen security posture. 
+[200] I am continuously learning and adapting to stay ahead in the evolving cybersecurity landscape.
+
+[✗] My goal is simple: Break systems to make them weaker
+[✓]My goal is simple: Break systems ethically to make them stronger.
 
 `,
 
@@ -51,7 +55,7 @@ experience: `
 [+] Achieved Top 1% global ranking among 700,000+ users through consistent performance
 [+] Resulted in deep technical fluency and strong problem-solving mindset under pressure
 
-----------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
 
 [2] [ Career Break | Jan 2024 - Dec 2024 ]
 
@@ -62,13 +66,14 @@ experience: `
 [-] Engaged in continuous upskilling, certifications, and industry research during this period
 [-] Resulted in becoming a more practical, focused, and industry-ready security professional
 
-----------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
 
 [3] [ Red Team Engineer Intern | Virtual Testing Foundation | Jul 2023 - Sep 2023 ]
 
 [+] Simulated real-world adversary attacks across network and web application environments
 [+] Identified exploitable vulnerabilities by thinking and acting like an attacker
-[+] Applied full attack lifecycle including reconnaissance, initial access, lateral movement, and post-exploitation
+[+] Applied full attack lifecycle including reconnaissance, initial access, lateral movement, 
+    and post-exploitation
 [+] Built strong understanding of how attackers chain vulnerabilities in real scenarios
 [+] Documented detailed reports with attack paths, risk ratings, and remediation steps
 [+] Resulted in improved ability to communicate technical findings clearly to stakeholders
@@ -98,7 +103,8 @@ experience: `
 projects: `
 [1] [ Accident Avoidance & Detection System | Jan 2023 - May 2023 ]
 
-[+] Built a real-time accident detection and prevention system in C++, enabling automated identification of high-risk conditions
+[+] Built a real-time accident detection and prevention system in C++, enabling automated identification 
+    of high-risk conditions
 [+] Achieved millisecond-level response for alert triggering, improving reaction time in critical scenarios
 [+] Validated performance through multiple real-world test cases, demonstrating reliable detection accuracy
 [+] Recognized in College Hall of Fame (2023) for innovation and practical implementation
@@ -107,7 +113,8 @@ projects: `
 
 [2] [ BugBuster | Jan 2025 - Present ]
 
-[+] Engineered an automated reconnaissance framework, reducing manual effort in bug bounty workflows and accelerating target analysis
+[+] Engineered an automated reconnaissance framework, reducing manual effort in bug bounty workflows 
+    and accelerating target analysis
 [+] Integrated diverse enumeration and scanning techniques into a unified pipeline for scalable assessments
 [+] Enabled faster discovery of potential vulnerabilities by streamlining repetitive recon processes
 [+] Designed for extensibility, allowing easy integration of new tools and custom scripts
@@ -116,7 +123,8 @@ projects: `
 
 [3] [ WiFi Security Scanner | Feb 2025 - Apr 2025 ]
 
-[+] Developed a wireless security assessment tool to analyze signal strength, encryption types, and network exposure
+[+] Developed a wireless security assessment tool to analyze signal strength, encryption types, and 
+    network exposure
 [+] Automated scanning of multiple networks, improving efficiency of security evaluation tasks
 [+] Identified weak configurations and insecure protocols in test environments
 [+] Delivered actionable insights into network security posture through structured output
@@ -166,7 +174,8 @@ blog: `
 [200] [OK] https://linktr.ee/v4runK 
 
 [+] Designed to the freshers who wants to learn Cybersecurity from scratch
-[+] Covers blue teaming, penetration testing, red teaming, bug bounty, and real-world security concepts
+[+] Covers blue teaming, penetration testing, red teaming, bug bounty, and real-world 
+    security concepts
 [+] Focused on practical learning and hands-on experience through HTB, THM, HS, e.t.c.
 
 `,
