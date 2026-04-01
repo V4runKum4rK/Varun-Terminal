@@ -9,7 +9,7 @@ Certified Penetration Tester | Red Teaming | Bug Bounty
 [200] I am continuously learning and adapting to stay ahead in the evolving cybersecurity landscape.
 
 [✗] My goal is simple: Break systems to make them weaker
-[✓]My goal is simple: Break systems ethically to make them stronger.
+[✓] My goal is simple: Break systems ethically to make them stronger.
 
 `,
 
@@ -174,8 +174,7 @@ blog: `
 [200] [OK] https://linktr.ee/v4runK 
 
 [+] Designed to the freshers who wants to learn Cybersecurity from scratch
-[+] Covers blue teaming, penetration testing, red teaming, bug bounty, and real-world 
-    security concepts
+[+] Covers blue teaming, penetration testing, red teaming, bug bounty, and real-world security concepts
 [+] Focused on practical learning and hands-on experience through HTB, THM, HS, e.t.c.
 
 `,
