@@ -3,14 +3,14 @@ export const data = {
 whoami: `
 Certified Penetration Tester | Red Teaming | Bug Bounty
 
-> I specialize in identifying and exploiting real-world security weaknessesacross web applications, networks, and Active Directory environments.
-  > My approach is driven by an attacker’s mindset—focused on deep enumeration, precise exploitation, and validating real-world impact.
-    > I prioritize vulnerabilities that matter—delivering findings with clear methodology, technical depth, and measurable security risk.
+[200] I specialize in identifying and exploiting real-world security weaknessesacross web applications, networks, and Active Directory environments.
+[200] My approach is driven by an attacker’s mindset—focused on deep enumeration, precise exploitation, and validating real-world impact.
+[200] I prioritize vulnerabilities that matter—delivering findings with clear methodology, technical depth, and measurable security risk.
 
 `,
 
 skills: `
-----------------------------------------------------------------------------------------------------------------------------------
+
 CATEGORY                     | PT (Penetration Tester)         | RT (Red Teamer)                 | BBH (Bug Bounty Hunter)
 ----------------------------------------------------------------------------------------------------------------------------------
 Recon / Enumeration          | Network enum, OSINT             | OSINT, target profiling         | Asset discovery, OSINT
@@ -38,131 +38,115 @@ Tools – Exploitation         | Metasploit, SQLmap              | Cobalt Strike
 Tools – AD                   | BloodHound, CME                 | Rubeus, Impacket                | AD exposure tools
 Phishing / Social Eng        | Awareness                       | GoPhish, Evilginx               | Limited / rare scope
 Reporting                    | Tech reports, remediation       | Attack narrative, MITRE mapping | PoC & impact reports
------------------------------------------------------------------------------------------------------------------------------------
 
 `,
 
 experience: `
 [1] [ CTF Player | TryHackMe | Jan 2023 - Present ]
 
-> Started with hands-on labs to understand real-world attack techniques and adversary behavior
-  > Progressed into advanced topics including Active Directory attacks, web exploitation, and OSINT
-
-      > Solved complex rooms across Windows and Linux environments covering exploitation and post-exploitation
-  > Built strong practical skills beyond certifications through continuous challenge-based learning
-
-          > Achieved Top 1% global ranking among 700,000+ users through consistent performance
-  > Resulted in deep technical fluency and strong problem-solving mindset under pressure
+[+] Started with hands-on labs to understand real-world attack techniques and adversary behavior
+[+] Progressed into advanced topics including Active Directory attacks, web exploitation, and OSINT
+[+] Solved complex rooms across Windows and Linux environments covering exploitation and post-exploitation
+[+] Built strong practical skills beyond certifications through continuous challenge-based learning
+[+] Achieved Top 1% global ranking among 700,000+ users through consistent performance
+[+] Resulted in deep technical fluency and strong problem-solving mindset under pressure
 
 ----------------------------------------------------------------------------------------------------
 
 [2] [ Career Break | Jan 2024 - Dec 2024 ]
 
-    > Took a strategic pause to deeply analyze real-world security challenges faced by organizations
-          > Focused on understanding practical problems beyond theoretical knowledge
-
-  > Rebuilt thinking process towards a more analytical and attacker-focused mindset
-        > Shifted approach from learning concepts to applying them in realistic scenarios
-
-> Engaged in continuous upskilling, certifications, and industry research during this period
-      > Resulted in becoming a more practical, focused, and industry-ready security professional
+[-] Took a strategic pause to deeply analyze real-world security challenges faced by organizations
+[-] Focused on understanding practical problems beyond theoretical knowledge
+[-] Rebuilt thinking process towards a more analytical and attacker-focused mindset
+[-] Shifted approach from learning concepts to applying them in realistic scenarios
+[-] Engaged in continuous upskilling, certifications, and industry research during this period
+[-] Resulted in becoming a more practical, focused, and industry-ready security professional
 
 ----------------------------------------------------------------------------------------------------
 
 [3] [ Red Team Engineer Intern | Virtual Testing Foundation | Jul 2023 - Sep 2023 ]
 
-  > Simulated real-world adversary attacks across network and web application environments
-    > Identified exploitable vulnerabilities by thinking and acting like an attacker
-
-      > Applied full attack lifecycle including reconnaissance, initial access, lateral movement, and post-exploitation
-      > Built strong understanding of how attackers chain vulnerabilities in real scenarios
-
-    > Documented detailed reports with attack paths, risk ratings, and remediation steps
-  > Resulted in improved ability to communicate technical findings clearly to stakeholders
+[+] Simulated real-world adversary attacks across network and web application environments
+[+] Identified exploitable vulnerabilities by thinking and acting like an attacker
+[+] Applied full attack lifecycle including reconnaissance, initial access, lateral movement, and post-exploitation
+[+] Built strong understanding of how attackers chain vulnerabilities in real scenarios
+[+] Documented detailed reports with attack paths, risk ratings, and remediation steps
+[+] Resulted in improved ability to communicate technical findings clearly to stakeholders
 
 ----------------------------------------------------------------------------------------------------
 
 [4] [ Graduate Trainee | DXC Technology | May 2023 - Jun 2023 ]
 
-        > Gained exposure to enterprise-scale IT infrastructure and security operations
-      > Understood how large organizations manage systems, networks, and security processes
-
-    > Bridged academic knowledge with real-world enterprise practices
-  > Resulted in better understanding of organizational security environments and workflows
+[+] Gained exposure to enterprise-scale IT infrastructure and security operations
+[+] Understood how large organizations manage systems, networks, and security processes
+[+] Bridged academic knowledge with real-world enterprise practices
+[+] Resulted in better understanding of organizational security environments and workflows
 
 ----------------------------------------------------------------------------------------------------
 
 [5] [ Cyber Security Analyst Intern | Teachnook | Jan 2023 - Mar 2023 ]
 
-  > Started with structured training in threat analysis and vulnerability assessment methodologies
-    > Built foundational knowledge in identifying and analyzing security issues
-
-    > Worked on hands-on projects involving network defense and security monitoring
-        > Developed practical skills required for real-world cybersecurity roles
-
-  > Strengthened core fundamentals which later supported advanced penetration testing learning
-> Resulted in a solid base for transitioning into offensive security
+[+] Started with structured training in threat analysis and vulnerability assessment methodologies
+[+] Built foundational knowledge in identifying and analyzing security issues
+[+] Worked on hands-on projects involving network defense and security monitoring
+[+] Developed practical skills required for real-world cybersecurity roles
+[+] Strengthened core fundamentals which later supported advanced penetration testing learning
+[+] Resulted in a solid base for transitioning into offensive security
 
 `,
 
 projects: `
 [1] [ Accident Avoidance & Detection System | Jan 2023 - May 2023 ]
 
-  > Built a real-time system to detect and prevent accidents using sensor-based monitoring
-> Designed to improve safety by identifying critical conditions before failure occurs
-
-      > Implemented logic for detection, alert triggering, and continuous monitoring
-    > Resulted in a functional prototype capable of identifying risk scenarios effectively
+[+] Built a real-time accident detection and prevention system in C++, enabling automated identification of high-risk conditions
+[+] Achieved millisecond-level response for alert triggering, improving reaction time in critical scenarios
+[+] Validated performance through multiple real-world test cases, demonstrating reliable detection accuracy
+[+] Recognized in College Hall of Fame (2023) for innovation and practical implementation
 
 ----------------------------------------------------------------------------------------------------
 
 [2] [ BugBuster | Jan 2025 - Present ]
 
-  > Developed an automation tool for bug bounty reconnaissance and vulnerability detection
-        > Built to reduce manual effort and improve efficiency in large-scale testing
-
-     > Integrated multiple scanning and enumeration techniques into a single workflow
-  > Resulted in faster discovery of vulnerabilities and improved productivity
+[+] Engineered an automated reconnaissance framework, reducing manual effort in bug bounty workflows and accelerating target analysis
+[+] Integrated diverse enumeration and scanning techniques into a unified pipeline for scalable assessments
+[+] Enabled faster discovery of potential vulnerabilities by streamlining repetitive recon processes
+[+] Designed for extensibility, allowing easy integration of new tools and custom scripts
 
 ----------------------------------------------------------------------------------------------------
 
 [3] [ WiFi Security Scanner | Feb 2025 - Apr 2025 ]
 
-> Built a tool to analyze WiFi signal strength, encryption type, and network exposure
-      > Designed to understand wireless security posture and potential weaknesses
-
-  > Implemented scanning for signal metrics and security configurations
-    > Resulted in clear visibility of network strength and security levels
+[+] Developed a wireless security assessment tool to analyze signal strength, encryption types, and network exposure
+[+] Automated scanning of multiple networks, improving efficiency of security evaluation tasks
+[+] Identified weak configurations and insecure protocols in test environments
+[+] Delivered actionable insights into network security posture through structured output
 
 ----------------------------------------------------------------------------------------------------
 
 [4] [ Extension Checker | Mar 2025 - Jun 2025 ]
 
-    > Developed a tool to identify allowed file upload extensions in applications
-  > Built to assist in testing file upload restrictions and bypass opportunities
-
-  > Implemented logic to test and validate multiple extension formats dynamically
-        > Resulted in improved detection of weak upload validation mechanisms
+[+] Built an automated tool to test file upload validation by probing multiple extension formats
+[+] Reduced manual testing time significantly by executing bulk validation checks in seconds
+[+] Discovered bypass scenarios in simulated environments with weak filtering mechanisms
+[+] Enhanced coverage and consistency in identifying insecure file upload implementationss
 
 ----------------------------------------------------------------------------------------------------
 
 [5] [ Active Directory Enterprise Lab | Apr 2025 - Present ]
 
-      > Built a full enterprise-level Active Directory environment for attack simulation
-    > Designed to practice internal network attacks and privilege escalation techniques
-
-  > Configured domain services, users, policies, and attack paths for realism
-        > Resulted in hands-on experience with real-world AD attack scenarios
+[+] Designed and deployed a full-scale Active Directory lab simulating enterprise network environments
+[+] Configured domain services, user roles, and group policies to replicate real-world infrastructure
+[+] Practiced privilege escalation, lateral movement, and attack path analysis techniques
+[+] Strengthened hands-on expertise in internal network security and adversarial scenarios
 
 ----------------------------------------------------------------------------------------------------
 
 [6] [ Web Application Security Lab | Aug 2025 - Nov 2025 ]
 
-  > Built a dedicated lab for testing OWASP Top 10 vulnerabilities in web applications
-      > Designed to simulate real-world web security flaws and attack vectors
-
-  > Implemented vulnerable applications and testing scenarios for exploitation practice
-    > Resulted in stronger web security testing skills and practical understanding
+[+] Built a controlled lab environment to simulate and exploit vulnerabilities aligned with OWASP Top 10
+[+] Deployed intentionally vulnerable applications to practice real-world attack techniques
+[+] Executed testing across injection flaws, authentication issues, and security misconfigurations
+[+] Improved practical web security skills through repeated exploitation and analysis
 
 `,
 
@@ -179,23 +163,23 @@ certifications: `
 `,
 
 blog: `
-[[ https://linktr.ee/v4runK ]]
+[200] [OK] https://linktr.ee/v4runK 
 
-    > Designed to the freshers who wants to learn Cybersecurity from scratch
-> Covers blue teaming, penetration testing, red teaming, bug bounty, and real-world security concepts
-  > Focused on practical learning and hands-on experience through HTB, THM, HS, e.t.c.
+[+] Designed to the freshers who wants to learn Cybersecurity from scratch
+[+] Covers blue teaming, penetration testing, red teaming, bug bounty, and real-world security concepts
+[+] Focused on practical learning and hands-on experience through HTB, THM, HS, e.t.c.
 
 `,
 
 contact: `
 
-[✓] Email      : varun.kendole@gmail.com
-[✓] GitHub     : https://github.com/V4runKum4rK
-[✓] Instagram  : https://www.instagram.com/chittu_varun/
-[✓] LinkedIn   : https://www.linkedin.com/in/kendole-varun-kumar/
-[✓] Linktree   : https://linktr.ee/v4runK
-[✓] Medium     : https://medium.com/@varun.kendole
-[✓] Twitter/X  : https://x.com/ChittuVarun
+[200] [OK] Email      : varun.kendole@gmail.com
+[200] [OK] GitHub     : https://github.com/V4runKum4rK
+[200] [OK] Instagram  : https://www.instagram.com/chittu_varun/
+[200] [OK] LinkedIn   : https://www.linkedin.com/in/kendole-varun-kumar/
+[200] [OK] Linktree   : https://linktr.ee/v4runK
+[200] [OK] Medium     : https://medium.com/@varun.kendole
+[200] [OK] Twitter/X  : https://x.com/ChittuVarun
 
 `
 };
